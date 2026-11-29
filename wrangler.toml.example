@@ -1,0 +1,10 @@
+# Example only. Copy to wrangler.toml after replacing the database_id.
+# Cloudflare dashboard settings are also valid for configuring the D1 binding.
+name = "arg0-labs-official"
+pages_build_output_dir = "./page"
+compatibility_date = "2026-11-28"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "arg0-labs-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
